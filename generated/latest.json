@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:50:57+00:00",
+  "updated_at": "2026-12-26T14:59:56+00:00",
   "sources": {
     "news": "OK, 0 recent matches, 0 retained",
     "papers": "OK, ORCID-filtered OpenAlex; 69 retained"
@@ -180,7 +180,7 @@
     {
       "title": "Enhancing livestock health monitoring: AI driven approaches for anemia detection in small ruminants.",
       "year": 2025,
-      "date": "2025-10-01",
+      "date": "2025-10-04",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf300.738",
       "doi": "https://doi.org/10.1093/jas/skaf300.738",
@@ -189,7 +189,7 @@
     {
       "title": "186 Impact of Sericea lespedeza extract on the quality of cooled and cryopreserved bull spermatozoa.",
       "year": 2025,
-      "date": "2025-10-01",
+      "date": "2025-10-04",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf300.072",
       "doi": "https://doi.org/10.1093/jas/skaf300.072",
@@ -198,7 +198,7 @@
     {
       "title": "PSIV-10 Towards automated anemia detection: AI models for accurate FAMACHA classification in outdoor environments.",
       "year": 2025,
-      "date": "2025-10-01",
+      "date": "2025-10-04",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf300.497",
       "doi": "https://doi.org/10.1093/jas/skaf300.497",
@@ -207,7 +207,7 @@
     {
       "title": "PSV-25 Comparative analysis of condensed tannins in Lespedeza cuneata: Structural composition and relative abundance.",
       "year": 2025,
-      "date": "2025-10-01",
+      "date": "2025-10-04",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf300.549",
       "doi": "https://doi.org/10.1093/jas/skaf300.549",
@@ -216,7 +216,7 @@
     {
       "title": "PSIII-2 Machine learning-based image classification of sericea lespedeza: A comparative study.",
       "year": 2025,
-      "date": "2025-10-01",
+      "date": "2025-10-04",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf300.435",
       "doi": "https://doi.org/10.1093/jas/skaf300.435",
@@ -225,7 +225,7 @@
     {
       "title": "PSI-15 Understanding seasonal trends in anemia risk: A multi-scale analysis of fecal egg count, PCV, and FAMACHA scores.",
       "year": 2025,
-      "date": "2025-10-01",
+      "date": "2025-10-04",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf300.420",
       "doi": "https://doi.org/10.1093/jas/skaf300.420",
@@ -234,7 +234,7 @@
     {
       "title": "450 Utilizing bioelectrical impedance analysis to predict the impact of parasitic infestation on testicular morphometrics and sperm quality in male goats.",
       "year": 2025,
-      "date": "2025-10-01",
+      "date": "2025-10-04",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf300.247",
       "doi": "https://doi.org/10.1093/jas/skaf300.247",
@@ -304,18 +304,9 @@
       "openalex_id": "https://openalex.org/W4411992668"
     },
     {
-      "title": "Smart farming with AI: Enhancing anemia detection in small ruminants",
-      "year": 2025,
-      "date": "2025-06-06",
-      "venue": "Veterinary Parasitology",
-      "url": "https://doi.org/10.1016/j.vetpar.2025.110525",
-      "doi": "https://doi.org/10.1016/j.vetpar.2025.110525",
-      "openalex_id": "https://openalex.org/W4411104590"
-    },
-    {
       "title": "51 Effect of height of blood drops on novel blood biosenor for predicting anemia in goats",
       "year": 2025,
-      "date": "2025-06-01",
+      "date": "2025-06-17",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf170.177",
       "doi": "https://doi.org/10.1093/jas/skaf170.177",
@@ -324,7 +315,7 @@
     {
       "title": "57 Leveraging bioelectrical impedance analysis and machine learning for early detection of parasitic infections in dairy goats",
       "year": 2025,
-      "date": "2025-06-01",
+      "date": "2025-06-17",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf170.176",
       "doi": "https://doi.org/10.1093/jas/skaf170.176",
@@ -333,7 +324,7 @@
     {
       "title": "59 Identification of parasitic dairy goats using Bio-Electrical Impedance Analysis",
       "year": 2025,
-      "date": "2025-06-01",
+      "date": "2025-06-17",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf170.179",
       "doi": "https://doi.org/10.1093/jas/skaf170.179",
@@ -342,7 +333,7 @@
     {
       "title": "8 Automated classification of FAMACHA scores using Machine Learning Models for Anemia detection in small ruminants",
       "year": 2025,
-      "date": "2025-06-01",
+      "date": "2025-06-17",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf170.146",
       "doi": "https://doi.org/10.1093/jas/skaf170.146",
@@ -351,11 +342,20 @@
     {
       "title": "2 Assessing the effects of parasitism and long-term freezing on quality of goat meat using Bioelectrical Impedance Analysis",
       "year": 2025,
-      "date": "2025-06-01",
+      "date": "2025-06-17",
       "venue": "Journal of Animal Science",
       "url": "https://doi.org/10.1093/jas/skaf170.149",
       "doi": "https://doi.org/10.1093/jas/skaf170.149",
       "openalex_id": "https://openalex.org/W4411737457"
+    },
+    {
+      "title": "Smart farming with AI: Enhancing anemia detection in small ruminants",
+      "year": 2025,
+      "date": "2025-06-06",
+      "venue": "Veterinary Parasitology",
+      "url": "https://doi.org/10.1016/j.vetpar.2025.110525",
+      "doi": "https://doi.org/10.1016/j.vetpar.2025.110525",
+      "openalex_id": "https://openalex.org/W4411104590"
     },
     {
       "title": "Evaluating the efficacy of bioelectrical impedance analysis using machine learning models for the classification of goats exposed to Haemonchosis",
@@ -522,7 +522,7 @@
     {
       "title": "Estimating Salmonella Typhimurium Growth on Chicken Breast Fillets Under Simulated Less-Than-Truckload Dynamic Temperature Abuse",
       "year": 2024,
-      "date": "2024-11-01",
+      "date": "2024-11-07",
       "venue": "Foodborne Pathogens and Disease",
       "url": "https://doi.org/10.1089/fpd.2024.0018",
       "doi": "https://doi.org/10.1089/fpd.2024.0018",
